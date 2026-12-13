@@ -2,7 +2,8 @@
 <html lang="lt">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#eef0f7">
 <meta name="color-scheme" content="light">
 <title>Kryptis – rotacijų planas</title>
 <meta name="claude:search" content="Kryptis is a crew rotation planner. A weekly schedule grid, a timeline and an Excel-style table show who is on site, travelling or has a ticket bought. Upload a flight ticket photo and AI reads passenger, route and dates into the plan. Shows a summary strip, missing return ticket alerts and CSV export. Modern card-based look with a dark planner panel.">
@@ -141,6 +142,99 @@ h3.sec{font-size:12px;color:var(--mut);font-weight:600;margin:18px 0 0}
 .segc button.on{border-color:var(--c);background:color-mix(in srgb,var(--c) 12%,#fff);color:var(--c);font-weight:600}
 @media(max-width:1180px){.forco{display:none}}
 @media(max-width:900px){.stats{grid-template-columns:repeat(2,1fr);padding:6px 14px 14px}.top-in{gap:12px;padding:12px 14px;overflow:auto}.bar{flex-wrap:wrap;padding:14px}.panel{margin:0 14px 20px;border-radius:24px}.alerts{padding:0 14px 12px}}
+
+/* ---- Mobile / touch ---- */
+html{-webkit-text-size-adjust:100%}
+.tabs,.wkw,.tl,.tbl,.dr .bd{-webkit-overflow-scrolling:touch}
+button,.wk .c,.wk .nm,.tbl td{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+@media(max-width:700px){
+body{font-size:14px}
+input,select{font-size:16px;padding:11px 12px}
+.top{padding-top:env(safe-area-inset-top)}
+.top-in{display:grid;grid-template-columns:1fr auto;gap:10px 8px;padding:10px 14px 8px;overflow:visible}
+.brand span,.sp,.forco{display:none}
+.brand b{font-size:17px}
+.tabs{grid-column:1/-1;grid-row:2;overflow-x:auto;scrollbar-width:none;justify-content:space-between}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:1;white-space:nowrap;padding:10px 12px;font-size:13px}
+.acts{grid-column:2;grid-row:1}
+.acts .btn:not(.p){display:none}
+body:not(.home) .acts .btn:not(.p){display:inline-flex}
+.acts .btn{padding:10px 14px;font-size:13px;white-space:nowrap}
+body:not(.home) #bExcel{display:none}
+.stats{grid-template-columns:1fr 1fr;gap:10px;padding:4px 14px 12px}
+.st{min-height:0;padding:14px 14px 12px;border-radius:20px}
+.st .v{font-size:30px;margin-top:8px}
+.st .ch{padding-top:10px}
+.bars,.st .line{height:34px}
+.alerts{padding:0 14px 10px}
+.al{padding:10px 12px;border-radius:16px;font-size:13px;flex-wrap:wrap;gap:8px}
+.al button{padding:8px 14px}
+.panel{margin:0 10px calc(16px + env(safe-area-inset-bottom));border-radius:20px}
+.bar{padding:12px;gap:8px}
+.nav{width:100%;gap:6px}
+.nav .lab{flex:1;min-width:0;text-align:center;font-size:14px;padding:0}
+.nav .btn.sm{padding:10px 14px;font-size:15px}
+#demoTag{order:5;width:100%}
+.bar .sp{display:none}
+.srch{width:100%;flex:1 1 100%;order:3}
+#bAdd{flex:1;order:4;padding:11px 14px}
+#bClear{order:4;padding:11px 12px}
+.wkw,.tl,.tbl{max-height:calc(100dvh - 300px);min-height:300px}
+.wk{grid-template-columns:128px repeat(7,minmax(86px,1fr));min-width:730px}
+.wk .nm{padding:8px 8px 8px 12px;gap:8px}
+.wk .nm .av,.tr .nm .av{width:28px;height:28px;font-size:10px}
+.wk .nm .t{font-size:12.5px}.wk .nm .s{font-size:11px}
+.wk .hh,.wk .ft.hh{padding-left:12px}
+.wk .h{padding:9px 8px}
+.wk .c{min-height:54px;padding:3px}
+.dc{padding:6px 8px;border-radius:11px}
+.tr .nm{width:128px;padding:6px 8px 6px 12px;gap:8px}
+.tr .nm .s{display:none}
+.tbl th.n,.tbl td.n{min-width:116px;max-width:116px;padding:6px 8px 6px 12px;font-size:12px}
+.tbl td.d{width:30px;min-width:30px;height:38px}
+.leg{padding:12px;gap:8px 14px}
+#hint{margin-left:0!important;width:100%}
+.ov{backdrop-filter:none}
+.dr{width:100%;top:auto;max-height:92dvh;height:92dvh;border-radius:24px 24px 0 0;transform:translateY(105%);box-shadow:0 -30px 80px -30px rgba(30,20,100,.4)}
+.dr.on{transform:none}
+.dr header{padding:0 14px;height:56px}
+.dr .bd{padding:16px 14px calc(20px + env(safe-area-inset-bottom))}
+.drop{padding:26px 14px}
+.tkc{grid-template-columns:1fr}
+.two{grid-template-columns:1fr 1fr}
+.mod{width:calc(100% - 20px);max-height:90dvh;overflow:auto;padding:18px;border-radius:24px}
+.segc button{padding:13px 4px;font-size:12.5px}
+/* landing */
+.hin{padding:20px 16px 28px;gap:28px}
+.hero h1{font-size:32px;margin:16px 0 12px}
+.lead{font-size:15px}
+.cta .btn.lg{flex:1 1 100%;text-align:center}
+.eyebrow{font-size:10.5px;gap:8px}
+.pv{border-radius:22px}
+.pv .pt{padding:12px 14px}
+.pv .wk{grid-template-columns:96px repeat(7,minmax(40px,1fr));min-width:0}
+.pv .wk .nm{padding:6px 4px 6px 10px}
+.pv .wk .nm .av,.pv .wk .nm .s{display:none}
+.pv .dc b{font-size:9.5px}
+.float{position:static;margin:12px 0 0;max-width:none}
+.hsec{padding:26px 16px}
+.hsec h2{font-size:24px}
+.hsec .hs{font-size:14.5px;margin-bottom:20px}
+.g3>div,.g2>div,.steps>div,.st2 .box{padding:20px 20px 10px;border-radius:22px}
+.st2 .box{padding-bottom:16px}
+.hcta{padding:20px 16px 32px}
+.cbox{padding:24px 20px;border-radius:24px;gap:18px}
+.cbox h2{font-size:22px}
+.cbox .btn.p{width:100%}
+.hfoot{padding:0 16px 32px}
+}
+@media(max-width:380px){
+.stats{grid-template-columns:1fr}
+.hero h1{font-size:28px}
+.tabs button{padding:10px 8px;font-size:12.5px}
+}
+@media(hover:none){.btn:hover,.wk .c:hover{background:inherit}.wk .c:hover .dc:not(.o){transform:none}.wk .c.td:hover{background:var(--todaybg)}.btn.p:hover{background:var(--pri)}}
 
 #home{display:none}
 body.home #home{display:block}
